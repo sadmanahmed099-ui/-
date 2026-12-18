@@ -1,0 +1,6 @@
+{
+  "name": "ব্যবসার হিসাব — আমদানি, রপ্তানি ও স্টক খাতা",
+  "description": "দোকান ও ব্যবসার প্রোডাক্ট লিস্ট, আমদানি-রপ্তানি, অটোমেটিক স্টক হিসাব, লাভ-ক্ষতি, বকেয়া এবং গুগল ড্রাইভ ব্যাকআপ অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
